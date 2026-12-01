@@ -1,0 +1,22 @@
+"TMLR":
+  url: https://jmlr.org/tmlr/
+  color: "#2c5f8a"
+
+"ICDE":
+  url: https://icde2023.ics.uci.edu/
+  color: "#4a6b3a"
+
+"PVLDB":
+  url: https://www.vldb.org/pvldb/
+  color: "#7a4a2c"
+
+"WSDM":
+  url: https://www.wsdm-conference.org/
+  color: "#1f7a6b"
+
+"Preprint":
+  color: "#5a6270"
+
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"

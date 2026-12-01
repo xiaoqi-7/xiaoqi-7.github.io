@@ -1,0 +1,14 @@
+github_users:
+  - xiaoqi-7
+
+repo_description_lines_max: 2
+
+github_repos:
+  - xiaoqi-7/tether-fallout
+  - xiaoqi-7/MAP-Graph
+  - xiaoqi-7/memory-rollback
+  - xiaoqi-7/GraphMemory
+  - xiaoqi-7/Active-Preference-Acquisition
+  - xiaoqi-7/Agent-Tracing-Survey
+  - xiaoqi-7/Multi-Agent-Memory-Survey
+  - kaito-project/kaito
