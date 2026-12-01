@@ -36,9 +36,9 @@ I received my Ph.D. in Computer Science and Engineering from **[UNSW Sydney](htt
 
 **Research directions**
 
-- **Memory that stays correct** — detecting, withdrawing, and repairing what an agent remembers when the facts behind it change: [Tether](https://arxiv.org/abs/2610.25123), [rollback repair](https://arxiv.org/abs/2608.10502), state revision, [action-conditioned verification](https://arxiv.org/abs/2610.31446), [MemTX](https://arxiv.org/abs/2607.23929).
-- **Provenance and shared-memory governance** — recording where each memory came from, and using that to decide what may be retrieved, shared, or acted on: [provenance-aware retrieval](https://arxiv.org/abs/2609.25913) (WSDM 2027), [MAP-Graph](https://arxiv.org/abs/2608.10509), and a [TMLR survey](https://arxiv.org/abs/2606.04990) on evidence tracing in LLM agents.
-- **Persistent and proactive agents** — agents that acquire the information they will need later and form their own agendas: [active preference acquisition](https://arxiv.org/abs/2610.31107), proactive agenda formation (ongoing).
+- **Memory that stays correct** — detecting, withdrawing, and repairing what an agent remembers when the facts behind it change: [Tether](https://arxiv.org/abs/2610.25123), [PACMI](https://arxiv.org/abs/2610.05732), [rollback repair](https://arxiv.org/abs/2608.10502), state revision, [action-conditioned verification](https://arxiv.org/abs/2610.31446), [MemTX](https://arxiv.org/abs/2607.23929).
+- **Provenance and shared-memory governance** — recording where each memory came from, and using that to decide what may be retrieved, shared, or acted on: [provenance-aware retrieval](https://arxiv.org/abs/2609.25913) (WSDM 2027), [MAP-Graph](https://arxiv.org/abs/2608.10509), an [epistemic-admission benchmark](https://arxiv.org/abs/2609.30813) for shared memory, and surveys on [evidence tracing](https://arxiv.org/abs/2606.04990) (TMLR) and [multi-agent memory](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7432218).
+- **Persistent and proactive agents** — agents that acquire the information they will need later and form their own agendas: [active preference acquisition](https://arxiv.org/abs/2610.31107), [CogniFold](https://arxiv.org/abs/2605.13438), proactive agenda formation (ongoing).
 
 **Collaborations:** Sparse LLM inference with Moffett AI and Uploading Inc. (US).
 
